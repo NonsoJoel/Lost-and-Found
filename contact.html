@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT&HELP</title>
+    <link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-brand">
+            <img src="https://www.babcock.edu.ng/storage/media/babcock-university-logo.jpg" alt="Logo" class="main-logo">
+            <span class="university-name">BABCOCK UNIVERSITY</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="browse_items.html">Browse Button</a>
+            <a href="report_item.html">Report Item</a>
+            <a href="admin.html">Admin</a>
+            <a href="contact.html">Contact & Help</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+    <div class="container">
+        <header>
+            <h1>Contact & Help</h1>
+            <p>Need support with a lost item or want to report a found article? Use the form below to submit a ticket, or review our quick help topics first.</p>
+        </header>
+
+        <div class="grid">
+            <section class="card">
+                <h2>Get in touch</h2>
+                <ul class="contact-list">
+                    <li><strong>Email:</strong> <a href="mailto:support@lostfound.com">support@lostfound.com</a></li>
+                    <li><strong>Phone:</strong> <a href="tel:+1234567890">08025632819</a></li>
+                    <li><strong>Hours:</strong> Mon–Fri, 9am–6pm</li>
+                    <li><strong>Location:</strong> Online support for lost and found claims</li>
+                </ul>
+
+                <div class="faq">
+                    <h2> FAQ's </h2>
+                    <details open>
+                        <summary class="orange">How can I report a lost item?</summary>
+                        <p>Submit the support ticket form on the right with as much detail as you can: item description, location, date lost, and any identifying features.</p>
+                    </details>
+                    <details>
+                        <summary class="blue">What happens after I submit a ticket?</summary>
+                        <p>Our support team reviews the ticket and contacts you by email with next steps. Keep your inbox open for a confirmation message.</p>
+                    </details>
+                    <details>
+                        <summary class="orange">Can I update my ticket later?</summary>
+                        <p>Yes. Use the same email address from your ticket and reply to the confirmation message you receive after submission.</p>
+                    </details>
+                    <details>
+                        <summary class="blue">How do I report a found item?</summary>
+                        <p>Use the support ticket form and select "Found item report" as the issue type. Provide details about the item and where it was found.</p>
+                    </details>
+                    <details>
+                        <summary class="orange">What if I have an urgent issue?</summary>
+                        <p>If you have an urgent issue, please call our support line at <u>08025632819</u> during business hours for immediate assistance.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Submit a support ticket</h2>
+                <form id="supportForm">
+                    <div>
+                        <label for="name">Full name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required />
+                    </div>
+
+                    <div>
+                        <label for="email">Email address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                    </div>
+
+                    <div>
+                        <label for="category">Issue type</label>
+                        <select id="category" name="category" required>
+                            <option value="">Choose a category</option>
+                            <option class="lost-item" value="lost-item">Lost item report</option>
+                            <option class="found-item" value="found-item">Found item report</option>
+                            <option class="account-help" value="account-help">Account help</option>
+                            <option class="other" value="other">Other question</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="details">Ticket details</label>
+                        <textarea id="details" name="details" placeholder="Describe your issue or the item in detail" required></textarea>
+                    </div>
+
+                    <div class="form-footer">
+                        <p class="hint">A support agent will reply to the email provided.</p>
+                        <button type="submit" class="submit-button">Send Ticket</button>
+                    </div>
+
+                    <div id="successNotification" class="notification">Thank you! Your support ticket has been submitted. We will contact you soon.</div>
+                </form>
+            </section>
+        </div>
+    </div>
+
+
+</body>
+</html>

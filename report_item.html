@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babcock University - Report Item</title>
+    <link rel="stylesheet" href="css/css3.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-brand">
+            <img src="https://www.babcock.edu.ng/storage/media/babcock-university-logo.jpg" alt="Babcock Logo" class="main-logo">
+            <span class="university-name">Babcock University</span>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="browse_items.html">Browse Button</a>
+            <a href="report_item.html">Report Item</a>
+            <a href="admin.html">Admin</a>
+            <a href="contact.html">Contact & Help</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <div class="report-card">
+            <form id="reportForm">
+                <div class="input-group">
+                    <label>Item Name (e.g. iPhone)</label>
+                    <input type="text" placeholder="What is the item?" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Item Description</label>
+                    <textarea rows="4" placeholder="Include color, brand, serial numbers, or distinct marks..."></textarea>
+                </div>
+
+                <div class="input-group">
+                    <label>Where did you lose/find it?</label>
+                    <input type="text" placeholder="e.g. SAT Library, Hall 3" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Item Status (Lost or Found)</label>
+                    <select id="id-select">
+                        <option value="Lost">Lost</option>
+                        <option value="Found">Found</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="Full name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Contact (matric no./phone)</label>
+                    <input type="text" placeholder="e.g 22/0939 or 09047327424" required>
+                </div>
+
+                <div class="upload-container" onclick="document.getElementById('file-input').click()">
+                    <div id="photo-preview">
+                        <span class="plus-icon">+</span>
+                    </div>
+                    <span class="upload-text">Add photo</span>
+                    <input type="file" id="file-input" accept="image/*" style="display: none;">
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Report</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="javascript/reportjava.js"></script>
+
+</body>
+</html>
